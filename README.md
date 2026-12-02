@@ -46,3 +46,8 @@ IBM HR Analytics Employee Attrition & Performance — [Kaggle](https://www.kaggl
 | `IBM_HR_Analysis.sql` | All 8 SQL queries used for analysis |
 | `IBM_HR dashboard.pdf` | Power BI dashboard export |
 | `IBM_HR.gif` | Interactive dashboard demo |
+
+
+## Author
+
+**Qurat Ul Ain Tariq**
